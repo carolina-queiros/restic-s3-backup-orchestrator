@@ -1,0 +1,6 @@
+.env
+*.key
+*.dump
+*.sql
+__pycache__/
+restore-test-*
