@@ -6,6 +6,6 @@ Wants=network-online.target
 [Service]
 Type=oneshot
 User=root
-ExecStart=/usr/bin/restic-backup.sh
+ExecStart=/usr/local/bin/restic-backup.sh
 StandardOutput=journal
 StandardError=journal
