@@ -1,0 +1,11 @@
+[Unit]
+Description=Weekly restic restore test (check + restore + sha256 compare)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/bin/python3 /usr/local/bin/verify-restore.py
+StandardOutput=journal
+StandardError=journal
