@@ -1,5 +1,7 @@
 # restic-s3-backup-orchestrator
 
+[![ci](https://github.com/carolina-queiros/restic-s3-backup-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/carolina-queiros/restic-s3-backup-orchestrator/actions/workflows/ci.yml)
+
 Nightly backups for my homelab: a bash script dumps PostgreSQL, backs up the dump and `/etc` with [restic](https://restic.net/) to an S3-compatible bucket (MinIO), and applies a retention policy. A second script restores the latest dump every Sunday and checks that it matches what was backed up. Both run from systemd timers.
 
 restic encrypts everything on the client and deduplicates, so only changed chunks are uploaded after the first run.
